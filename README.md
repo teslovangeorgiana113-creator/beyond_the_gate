@@ -4,6 +4,8 @@ An atmospheric 3D exploration project built with **C++ and OpenGL**, bringing to
 
 Developed for the Computer Graphics course at the Technical University of Cluj-Napoca.
 
+![Front view of the Victorian-style house in Beyond the Gate](docs/screenshots/house_front_view.png)
+
 ## About the Project
 
 Beyond the Gate explores the idea of a house as a place of memory: a familiar space that remains after the people who once brought it to life are gone.
@@ -152,6 +154,10 @@ This project helped me understand how asset preparation and rendering decisions 
 The most challenging parts involved correcting normals, preserving materials during export, separating animated components, tuning shadow bias, and choosing the drawing order for transparent surfaces.
 
 It also gave me experience combining several graphics techniques into one interactive scene with a consistent atmosphere.
+
+## More Screenshots
+
+[Explore the screenshot gallery](docs/screenshots)
 
 ## Acknowledgements
 
