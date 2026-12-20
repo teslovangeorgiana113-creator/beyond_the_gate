@@ -1,0 +1,23 @@
+# Visual Studio local settings
+.vs/
+*.vcxproj.user
+*.suo
+
+# Generated build directories
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Generated binaries and debugging files
+*.exe
+*.pdb
+*.ilk
+*.ipch
+*.iobj
+*.ipdb
+*.tlog/
+
+# Windows files
+Thumbs.db
+Desktop.ini

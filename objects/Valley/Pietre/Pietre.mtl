@@ -1,0 +1,12 @@
+# Blender 4.3.2 MTL File: 'Lume_Amenajare.blend'
+# www.blender.org
+
+newmtl Material.005
+Ns 360.000000
+Ka 0.486364 0.486364 0.486364
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Kd FFeqIGu rock 1.jpg
